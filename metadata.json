@@ -1,0 +1,6 @@
+{
+  "name": "SkillForge",
+  "description": "Modern online learning platform for coding, AI engineering, digital design, and product strategy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
